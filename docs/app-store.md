@@ -70,3 +70,8 @@ diagnostic : l'application n'a aucun SDK. C'est ce que dit `PrivacyInfo.xcprivac
   lien « Supprimer mon compte » mène à la page web dédiée, comme sur Android.
 - **Chiffrement** : HTTPS seulement, exempté (`ITSAppUsesNonExemptEncryption` à `false`).
 - **Connexion avec Apple** non exigée : pas de connexion par un service tiers.
+- **Règle 3.2 (application d'entreprise)** : premier envoi refusé le 2026-11-16, Apple ayant
+  jugé l'application réservée à une organisation. Réponse dans App Store Connect : service
+  public, inscription libre et gratuite sur le web, aucun achat dans l'application, paiement
+  par l'organisation sur le site (règle 3.1.3(c)) ; les notes de vérification le disent
+  désormais d'emblée. Une version refusée reste modifiable par `publish-listing.py`.
