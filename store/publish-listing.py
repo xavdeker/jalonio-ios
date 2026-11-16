@@ -33,6 +33,8 @@ COPYRIGHT = "2026 KersAI Factory"
 PRIVACY_URL = "https://app.jalonio.fr/confidentialite/"
 REVIEW = {"demoAccountName": "demo@jalonio.fr", "contactEmail": "contact@jalonio.fr"}
 ROOT = Path(__file__).resolve().parent
+# États où la fiche reste modifiable : en préparation, ou refusée (après un refus d'Apple)
+EDITABLE_STATES = {"PREPARE_FOR_SUBMISSION", "REJECTED", "METADATA_REJECTED", "DEVELOPER_REJECTED"}
 LOCALES = ["fr-FR", "en-US", "de-DE", "es-ES", "it", "pt-PT"]
 # Captures : nom du fichier (sans extension) → type d'écran d'App Store Connect
 DISPLAYS = {"iphone": "APP_IPHONE_67", "ipad": "APP_IPAD_PRO_3GEN_129"}
@@ -74,7 +76,7 @@ def main():
     info = next(i for i in call("GET", f"/v1/apps/{app['id']}/appInfos")["data"]
                 if i["attributes"]["state"] != "READY_FOR_DISTRIBUTION")
     version = next(v for v in call("GET", f"/v1/apps/{app['id']}/appStoreVersions")["data"]
-                   if v["attributes"]["appStoreState"] == "PREPARE_FOR_SUBMISSION")
+                   if v["attributes"]["appStoreState"] in EDITABLE_STATES)
     urls = json.loads((ROOT / "fiche" / "urls.json").read_text())
 
     # Nom, sous-titre, politique de confidentialité
