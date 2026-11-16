@@ -1,7 +1,11 @@
-Jalonio is a project management app for teams that already have a Jalonio workspace (accounts are created by invitation or on the website, never in the app).
+Jalonio is a general-purpose project management app (tickets, boards, sprints) for any team or organization, available to the general public. It is not built for a specific company.
+
+Who can use it: anyone. Any company, public body, association, school, freelancer or small team can create its own workspace for free at https://app.jalonio.fr/inscription/ (also linked from the sign-in screen, "Create a workspace"), without approval, contract or invitation from us. Users can also join a workspace when a colleague invites them. Accounts are never created in the app.
+
+Payment: there is no paid content and no purchase in the app. The service is free for up to 10 users per workspace; larger organizations subscribe on our website, paid by the organization (guideline 3.1.3(c)). The app shows no prices and no payment screens.
 
 Demo account, on the sign-in screen:
-- Workspace: demonstration
+- Workspace: demonstration (a sample workspace we created for the review, one of many independent customer workspaces)
 - Email and password: see the fields above (no two-factor authentication)
 
 Suggested tour (about 2 minutes):
@@ -10,4 +14,4 @@ Suggested tour (about 2 minutes):
 3. Open a ticket: change its status, assign it, add a comment.
 4. Alerts: notifications. Account: sign-out, link to the web page for account deletion.
 
-The demo workspace is reserved for review; changes are harmless. The app uses HTTPS only and contains no third-party SDK, advertising or tracking.
+Changes made in the demo workspace are harmless. The app uses HTTPS only and contains no third-party SDK, advertising or tracking.
