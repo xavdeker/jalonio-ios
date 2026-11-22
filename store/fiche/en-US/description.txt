@@ -17,4 +17,4 @@ Sovereign and respectful
 
 In six languages: French, English, German, Spanish, Italian and Portuguese.
 
-Jalonio is simple project management: tickets, boards, sprints and milestones, understood without training. A Jalonio workspace is required: create one at jalonio.fr.
+Jalonio is simple project management: tickets, boards, sprints and milestones, understood without training. A Jalonio workspace is required.

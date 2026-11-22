@@ -17,4 +17,4 @@ Souverän und respektvoll
 
 In sechs Sprachen: Französisch, Englisch, Deutsch, Spanisch, Italienisch und Portugiesisch.
 
-Jalonio ist einfaches Projektmanagement: Tickets, Boards, Sprints und Meilensteine, ohne Schulung verständlich. Ein Jalonio-Arbeitsbereich ist erforderlich: Erstellen Sie ihn auf jalonio.fr.
+Jalonio ist einfaches Projektmanagement: Tickets, Boards, Sprints und Meilensteine, ohne Schulung verständlich. Ein Jalonio-Arbeitsbereich ist erforderlich.

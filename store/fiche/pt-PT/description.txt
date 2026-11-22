@@ -17,4 +17,4 @@ Soberano e respeitador
 
 Em seis línguas: francês, inglês, alemão, espanhol, italiano e português.
 
-O Jalonio é a gestão de projetos simples: tickets, quadros, sprints e marcos, compreensíveis sem formação. É necessário um espaço Jalonio: crie-o em jalonio.fr.
+O Jalonio é a gestão de projetos simples: tickets, quadros, sprints e marcos, compreensíveis sem formação. É necessário um espaço Jalonio.

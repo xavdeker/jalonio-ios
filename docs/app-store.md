@@ -75,3 +75,9 @@ diagnostic : l'application n'a aucun SDK. C'est ce que dit `PrivacyInfo.xcprivac
   public, inscription libre et gratuite sur le web, aucun achat dans l'application, paiement
   par l'organisation sur le site (règle 3.1.3(c)) ; les notes de vérification le disent
   désormais d'emblée. Une version refusée reste modifiable par `publish-listing.py`.
+- **Règle 3.1.1 (achats intégrés)** : refus du 2026-11-22 (build 6.1) : le lien « Créez un espace
+  gratuitement » de l'écran de connexion (vers `/inscription/`) est un accès à un mécanisme d'achat
+  externe, Apple demande de retirer toute inscription d'organisation. Retirés : ce lien, la phrase
+  « créez-le sur jalonio.fr » de la description (six langues), la mention de l'inscription et des
+  abonnements dans les notes de vérification. L'application ne fait plus que se connecter à un
+  compte existant ; ne jamais y remettre de lien vers l'inscription, les tarifs ou la facturation.

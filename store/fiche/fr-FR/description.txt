@@ -17,4 +17,4 @@ Souverain et respectueux
 
 En six langues : français, anglais, allemand, espagnol, italien et portugais.
 
-Jalonio, c'est la gestion de projets simple : tickets, tableaux, sprints et jalons, compris sans formation. Un espace Jalonio est nécessaire : créez-le sur jalonio.fr.
+Jalonio, c'est la gestion de projets simple : tickets, tableaux, sprints et jalons, compris sans formation. Un espace Jalonio est nécessaire.

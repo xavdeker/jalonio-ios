@@ -17,4 +17,4 @@ Sovrano e rispettoso
 
 In sei lingue: francese, inglese, tedesco, spagnolo, italiano e portoghese.
 
-Jalonio è la gestione dei progetti semplice: ticket, bacheche, sprint e traguardi, comprensibili senza formazione. È necessario uno spazio Jalonio: createlo su jalonio.fr.
+Jalonio è la gestione dei progetti semplice: ticket, bacheche, sprint e traguardi, comprensibili senza formazione. È necessario uno spazio Jalonio.

@@ -4,7 +4,8 @@ import JalonioKit
 import SwiftUI
 
 /// Connexion : adresse de l'espace, e-mail, mot de passe, puis double authentification.
-/// Pas de création de compte dans l'application : invitation ou inscription web (ADR-0029).
+/// Pas de création de compte dans l'application, ni lien vers l'inscription : refus d'Apple sur la
+/// règle 3.1.1 (2026-11-22), un lien d'inscription d'organisation y vaut accès à un achat externe.
 struct LoginView: View {
     var notice: String?
 
@@ -67,11 +68,6 @@ struct LoginView: View {
                             }
                         } label: {
                             Text(L.tr("login_forgot")).font(.body)
-                                .multilineTextAlignment(.leading)
-                                .fixedSize(horizontal: false, vertical: true)
-                        }
-                        Link(destination: URL(string: "https://app.jalonio.fr/inscription/")!) {
-                            Text(L.tr("login_create_workspace")).font(.body)
                                 .multilineTextAlignment(.leading)
                                 .fixedSize(horizontal: false, vertical: true)
                         }
