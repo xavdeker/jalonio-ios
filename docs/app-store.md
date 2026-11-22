@@ -81,3 +81,7 @@ diagnostic : l'application n'a aucun SDK. C'est ce que dit `PrivacyInfo.xcprivac
   « créez-le sur jalonio.fr » de la description (six langues), la mention de l'inscription et des
   abonnements dans les notes de vérification. L'application ne fait plus que se connecter à un
   compte existant ; ne jamais y remettre de lien vers l'inscription, les tarifs ou la facturation.
+  Build 7.1 envoyée et rattachée le 2026-11-22 (`deploy-ios.sh`, puis `publish-listing.py`), à renvoyer
+  à la vérification depuis App Store Connect. Pour ne changer que les notes de vérification, l'API
+  accepte un PATCH du seul champ `notes` de `appStoreReviewDetails` : le mot de passe du compte de
+  démonstration déjà enregistré est conservé.
