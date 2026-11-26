@@ -54,6 +54,7 @@
 "login_workspace" = "Adresse de l’espace";
 "login_workspace_hint" = "Le nom de votre espace (il se termine par .%1$@) ou l’adresse de votre serveur";
 "login_workspace_invalid" = "Adresse invalide : saisissez le nom de votre espace, par exemple mon-organisation.";
+"login_workspace_prompt" = "Espace, ex. : mon-organisation.%1$@";
 "login_workspace_resolved" = "Adresse utilisée : %1$@";
 "notif_added_to_project" = "%1$@ vous a ajouté au projet %2$@";
 "notif_assigned" = "%1$@ vous a assigné %2$@ : %3$@";

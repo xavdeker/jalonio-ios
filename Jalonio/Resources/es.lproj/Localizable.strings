@@ -54,6 +54,7 @@
 "login_workspace" = "Dirección del espacio de trabajo";
 "login_workspace_hint" = "El nombre de su espacio de trabajo (termina en .%1$@) o la dirección de su servidor";
 "login_workspace_invalid" = "Dirección no válida: introduzca el nombre de su espacio de trabajo, por ejemplo mi-organizacion.";
+"login_workspace_prompt" = "Espacio, p. ej. mi-organizacion.%1$@";
 "login_workspace_resolved" = "Dirección utilizada: %1$@";
 "notif_added_to_project" = "%1$@ le ha añadido al proyecto %2$@";
 "notif_assigned" = "%1$@ le ha asignado %2$@: %3$@";

@@ -54,6 +54,7 @@
 "login_workspace" = "Adresse des Arbeitsbereichs";
 "login_workspace_hint" = "Der Name Ihres Arbeitsbereichs (er endet auf .%1$@) oder die Adresse Ihres Servers";
 "login_workspace_invalid" = "Ungültige Adresse: Geben Sie den Namen Ihres Arbeitsbereichs ein, zum Beispiel meine-organisation.";
+"login_workspace_prompt" = "Bereich, z. B. meine-organisation.%1$@";
 "login_workspace_resolved" = "Verwendete Adresse: %1$@";
 "notif_added_to_project" = "%1$@ hat Sie dem Projekt %2$@ hinzugefügt";
 "notif_assigned" = "%1$@ hat Ihnen %2$@ zugewiesen: %3$@";

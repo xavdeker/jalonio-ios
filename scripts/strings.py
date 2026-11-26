@@ -21,8 +21,21 @@ OUT = ROOT / "Jalonio/Resources"
 # Dossier Android → dossier iOS ; l'anglais est la langue de repli (comme sur Android).
 LANGS = {"values": "en", "values-fr": "fr", "values-de": "de", "values-es": "es", "values-it": "it", "values-pt": "pt"}
 
+# Textes Android absents d'iOS : l'inscription d'une organisation depuis l'app vaut accès à un
+# achat externe pour Apple (règle 3.1.1, refus du 2026-11-22).
+EXCLUDED = {"login_create_workspace"}
+
 # Textes propres à iOS : clé → {langue: texte}
 EXTRA = {
+    # Texte indicatif du champ de l'espace : un exemple d'adresse complète (%1$@ = domaine SaaS)
+    "login_workspace_prompt": {
+        "fr": "Espace, ex. : mon-organisation.%1$@",
+        "en": "Workspace, e.g. my-organisation.%1$@",
+        "de": "Bereich, z. B. meine-organisation.%1$@",
+        "es": "Espacio, p. ej. mi-organizacion.%1$@",
+        "it": "Spazio, es. mia-organizzazione.%1$@",
+        "pt": "Espaço, ex.: minha-organizacao.%1$@",
+    },
     # Tableau Kanban (iPad) : textes repris du tableau web (frontend/messages/board.<langue>.json)
     "close": {"fr": "Fermer", "en": "Close", "de": "Schließen", "es": "Cerrar", "it": "Chiudi", "pt": "Fechar"},
     "board_open": {"fr": "Tableau", "en": "Board", "de": "Board", "es": "Tablero", "it": "Bacheca", "pt": "Quadro"},
@@ -171,7 +184,7 @@ def main() -> None:
         plurals: dict[str, dict[str, str]] = {}
         for node in tree.getroot():
             name = node.get("name")
-            if node.get("translatable") == "false" or name is None:
+            if node.get("translatable") == "false" or name is None or name in EXCLUDED:
                 continue
             if node.tag == "string":
                 strings[name] = android_text("".join(node.itertext()))

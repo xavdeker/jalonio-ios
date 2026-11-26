@@ -91,7 +91,12 @@ struct LoginView: View {
 
     private var credentialsSection: some View {
         Section {
-            TextField(L.tr("login_workspace"), text: $workspace)
+            // Exemple d'adresse en texte indicatif (l'examen d'Apple l'a laissé vide) ; le nom du champ
+            // reste son libellé pour VoiceOver
+            TextField(
+                L.tr("login_workspace"), text: $workspace,
+                prompt: Text(L.tr("login_workspace_prompt", ServerAddress.saasDomain))
+            )
                 .textContentType(.URL)
                 .keyboardType(.URL)
                 .textInputAutocapitalization(.never)
