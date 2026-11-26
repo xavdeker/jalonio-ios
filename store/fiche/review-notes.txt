@@ -5,7 +5,7 @@ Who can use it: members of any Jalonio workspace. Workspaces are created by orga
 Payment: there is no paid content, no purchase, no price, no payment screen and no link to any of these in the app.
 
 Demo account, on the sign-in screen:
-- Workspace: demonstration (a sample workspace we created for the review, one of many independent customer workspaces)
+- Workspace address (first field of the sign-in screen): demonstration.jalonio.fr (typing just "demonstration" also works). It is a sample workspace we created for the review, one of many independent customer workspaces.
 - Email and password: see the fields above (no two-factor authentication)
 
 Suggested tour (about 2 minutes):
